@@ -1,277 +1,396 @@
 <!DOCTYPE html>
 <html lang="fa" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>سایت نمونه | ابزارها و پروژه‌های هوشمند</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg: #0b1020;
-      --surface: #121a30;
-      --surface-2: #18223f;
-      --text: #f3f6ff;
-      --muted: #9fb0d6;
-      --accent: #38bdf8;
-      --accent-2: #22c55e;
-      --border: rgba(255, 255, 255, 0.09);
+    <!-- Basic SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MyDot | شبکه اجتماعی مای دات</title>
+
+    <meta name="description" content="به MyDot بپیوندید؛ شبکه اجتماعی دات‌وان برای ارتباط با دیگران، اشتراک‌گذاری مطالب، دنبال کردن کاربران و ساختن جامعه‌ای پویا.">
+    <meta name="keywords" content="MyDot, مای دات, شبکه اجتماعی, DotOne, شبکه اجتماعی ایرانی, اشتراک گذاری مطالب">
+    <meta name="author" content="DotOne">
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow">
+    <meta name="theme-color" content="#000000">
+
+    <link rel="canonical" href="https://mydot.one/">
+
+    <!-- Language -->
+    <meta property="og:locale" content="fa_IR">
+    <meta http-equiv="content-language" content="fa">
+
+    <!-- Open Graph SEO -->
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="MyDot">
+    <meta property="og:title" content="MyDot | شبکه اجتماعی مای دات">
+    <meta property="og:description" content="به MyDot بپیوندید و با دیگران ارتباط برقرار کنید.">
+    <meta property="og:url" content="https://mydot.one/">
+    <meta property="og:image" content="https://mydot.one/logo/doto.png">
+    <meta property="og:image:alt" content="لوگوی MyDot">
+    <meta property="og:image:type" content="image/png">
+
+    <!-- Twitter SEO -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="MyDot | شبکه اجتماعی">
+    <meta name="twitter:description" content="به شبکه اجتماعی MyDot بپیوندید.">
+    <meta name="twitter:image" content="https://mydot.one/logo/doto.png">
+
+    <!-- Icons -->
+    <link rel="icon" href="https://mydot.one/favicon/favicon.ico">
+    <link rel="apple-touch-icon" href="https://mydot.one/favicon/apple-touch-icon.png">
+
+    <!-- Performance & Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="dns-prefetch" href="//www.google-analytics.com">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+    <!-- Structured Data: Organization -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "MyDot",
+      "alternateName": "مای دات",
+      "url": "https://mydot.one/",
+      "logo": "https://mydot.one/logo/doto.png",
+      "description": "MyDot is a social platform by DotOne."
     }
+    </script>
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: "Vazirmatn", sans-serif;
-      background: radial-gradient(circle at top right, #172554 0%, var(--bg) 55%);
-      color: var(--text);
-      min-height: 100vh;
-      line-height: 1.75;
+    <!-- Structured Data: Website -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "MyDot",
+      "alternateName": "مای دات",
+      "url": "https://mydot.one/",
+      "inLanguage": "fa"
     }
+    </script>
 
-    .container { max-width: 1040px; margin: 0 auto; padding: 28px 20px 60px; }
+    <style>
+        :root {
+            --bg: #05070d;
+            --surface: #0f1523;
+            --surface-hover: #161f33;
+            --border: rgba(255, 255, 255, 0.08);
+            --text: #f3f6fc;
+            --muted: #98a6bd;
+            --accent: #38bdf8;
+            --accent-2: #6366f1;
+        }
 
-    header {
-      display: flex; flex-wrap: wrap; align-items: center;
-      justify-content: space-between; gap: 16px;
-      padding-bottom: 24px; border-bottom: 1px solid var(--border);
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
 
-    .brand { display: flex; align-items: center; gap: 12px; font-size: 1.25rem; font-weight: 800; }
+        body {
+            font-family: "Vazirmatn", system-ui, -apple-system, sans-serif;
+            background: radial-gradient(circle at top right, rgba(56, 189, 248, 0.12), transparent 35%),
+                        radial-gradient(circle at bottom left, rgba(99, 102, 241, 0.12), transparent 35%),
+                        var(--bg);
+            color: var(--text);
+            line-height: 1.75;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
 
-    .brand-dot {
-      width: 14px; height: 14px; border-radius: 50%;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      box-shadow: 0 0 18px rgba(56, 189, 248, 0.7);
-    }
+        .container {
+            width: 100%;
+            max-width: 980px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
 
-    nav { display: flex; gap: 10px; flex-wrap: wrap; }
+        header {
+            padding: 20px 0;
+            border-bottom: 1px solid var(--border);
+            backdrop-filter: blur(8px);
+            position: sticky;
+            top: 0;
+            background: rgba(5, 7, 13, 0.8);
+            z-index: 10;
+        }
 
-    nav a {
-      color: var(--muted); text-decoration: none; padding: 8px 14px;
-      border-radius: 10px; border: 1px solid transparent; font-size: 0.92rem; transition: 0.2s;
-    }
+        .nav {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+        }
 
-    nav a:hover, nav a.active {
-      color: var(--text); background: var(--surface); border-color: var(--border);
-    }
+        .brand {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            text-decoration: none;
+            color: var(--text);
+            font-weight: 800;
+            font-size: 1.15rem;
+        }
 
-    .hero {
-      margin-top: 36px;
-      background: linear-gradient(145deg, rgba(24, 34, 63, 0.9), rgba(18, 26, 48, 0.95));
-      border: 1px solid var(--border); border-radius: 22px; padding: 32px 26px;
-    }
+        .brand img {
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            object-fit: cover;
+            background: #111;
+        }
 
-    .badge {
-      display: inline-block; background: rgba(56, 189, 248, 0.14); color: var(--accent);
-      border: 1px solid rgba(56, 189, 248, 0.3); padding: 4px 12px;
-      border-radius: 999px; font-size: 0.82rem; font-weight: 600; margin-bottom: 14px;
-    }
+        .nav-btn {
+            display: inline-flex;
+            align-items: center;
+            padding: 9px 18px;
+            border-radius: 12px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            color: #fff;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 700;
+            transition: opacity 0.2s;
+        }
 
-    h1 { font-size: clamp(1.6rem, 3.5vw, 2.4rem); font-weight: 800; margin-bottom: 12px; }
+        .nav-btn:hover {
+            opacity: 0.9;
+        }
 
-    .hero p { color: var(--muted); max-width: 680px; margin-bottom: 22px; }
+        main {
+            flex: 1;
+            padding: 56px 0 64px;
+        }
 
-    .actions { display: flex; gap: 12px; flex-wrap: wrap; }
+        .hero {
+            text-align: center;
+            max-width: 720px;
+            margin: 0 auto 56px;
+        }
 
-    button {
-      font-family: "Vazirmatn", sans-serif; cursor: pointer; border: none;
-      border-radius: 12px; padding: 10px 18px; font-size: 0.92rem; font-weight: 600; transition: 0.2s;
-    }
+        .badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(56, 189, 248, 0.12);
+            border: 1px solid rgba(56, 189, 248, 0.3);
+            color: var(--accent);
+            font-size: 0.85rem;
+            font-weight: 500;
+            margin-bottom: 18px;
+        }
 
-    .btn-primary { background: var(--accent); color: #061326; }
-    .btn-primary:hover { filter: brightness(1.08); }
+        h1 {
+            font-size: clamp(1.9rem, 4.5vw, 2.9rem);
+            font-weight: 800;
+            line-height: 1.3;
+            margin-bottom: 16px;
+        }
 
-    .btn-ghost { background: var(--surface-2); color: var(--text); border: 1px solid var(--border); }
-    .btn-ghost:hover { border-color: rgba(255, 255, 255, 0.25); }
+        .hero p {
+            color: var(--muted);
+            font-size: 1.05rem;
+            margin-bottom: 28px;
+        }
 
-    .section-head {
-      margin-top: 40px; margin-bottom: 18px; display: flex;
-      flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px;
-    }
+        .hero-actions {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 12px;
+        }
 
-    .section-head h2 { font-size: 1.3rem; font-weight: 700; }
+        .btn-primary {
+            padding: 12px 26px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, var(--accent), var(--accent-2));
+            color: #fff;
+            text-decoration: none;
+            font-weight: 700;
+        }
 
-    .filters { display: flex; gap: 8px; flex-wrap: wrap; }
+        .btn-secondary {
+            padding: 12px 26px;
+            border-radius: 14px;
+            background: var(--surface);
+            border: 1px solid var(--border);
+            color: var(--text);
+            text-decoration: none;
+            font-weight: 500;
+        }
 
-    .filter-btn {
-      padding: 7px 14px; font-size: 0.85rem;
-      background: var(--surface); color: var(--muted); border: 1px solid var(--border);
-    }
+        .btn-secondary:hover {
+            background: var(--surface-hover);
+        }
 
-    .filter-btn.active { background: var(--accent); color: #061326; border-color: transparent; }
+        .section-title {
+            font-size: 1.35rem;
+            font-weight: 700;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
 
-    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 16px; }
+        .section-title span {
+            width: 8px;
+            height: 8px;
+            border-radius: 50%;
+            background: var(--accent);
+            display: inline-block;
+        }
 
-    .card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: 18px;
-      padding: 20px; display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
-    }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
 
-    .card-tag { font-size: 0.78rem; color: var(--accent-2); font-weight: 600; }
-    .card h3 { font-size: 1.08rem; margin-top: 4px; }
-    .card p { color: var(--muted); font-size: 0.9rem; }
+        .card {
+            background: var(--surface);
+            border: 1px solid var(--border);
+            border-radius: 18px;
+            padding: 22px;
+            text-decoration: none;
+            color: var(--text);
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            transition: transform 0.2s, border-color 0.2s, background 0.2s;
+        }
 
-    .mini-tool {
-      margin-top: 40px; background: var(--surface);
-      border: 1px solid var(--border); border-radius: 20px; padding: 22px;
-    }
+        .card:hover {
+            transform: translateY(-4px);
+            border-color: rgba(56, 189, 248, 0.45);
+            background: var(--surface-hover);
+        }
 
-    .mini-tool h2 { font-size: 1.2rem; margin-bottom: 8px; }
-    .mini-tool p { color: var(--muted); font-size: 0.9rem; margin-bottom: 14px; }
+        .card-top {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
 
-    textarea {
-      width: 100%; min-height: 110px; background: var(--bg); color: var(--text);
-      border: 1px solid var(--border); border-radius: 14px; padding: 14px;
-      font-family: "Vazirmatn", sans-serif; font-size: 0.95rem; resize: vertical; margin-bottom: 12px;
-    }
+        .avatar {
+            width: 48px;
+            height: 48px;
+            border-radius: 14px;
+            background: linear-gradient(135deg, rgba(56, 189, 248, 0.25), rgba(99, 102, 241, 0.25));
+            border: 1px solid rgba(56, 189, 248, 0.35);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 800;
+            font-size: 1.2rem;
+            color: var(--accent);
+        }
 
-    .stats { display: flex; gap: 18px; flex-wrap: wrap; font-size: 0.9rem; color: var(--muted); }
-    .stats strong { color: var(--accent); }
+        .tag {
+            font-size: 0.78rem;
+            padding: 4px 10px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.06);
+            color: var(--muted);
+        }
 
-    footer {
-      margin-top: 48px; padding-top: 20px; border-top: 1px solid var(--border);
-      color: var(--muted); font-size: 0.85rem; text-align: center;
-    }
-  </style>
+        .card h3 {
+            font-size: 1.15rem;
+            font-weight: 700;
+        }
+
+        .card p {
+            color: var(--muted);
+            font-size: 0.92rem;
+        }
+
+        .card-link {
+            margin-top: auto;
+            color: var(--accent);
+            font-size: 0.9rem;
+            font-weight: 500;
+            direction: ltr;
+            text-align: right;
+        }
+
+        footer {
+            border-top: 1px solid var(--border);
+            padding: 24px 0;
+            text-align: center;
+            color: var(--muted);
+            font-size: 0.88rem;
+        }
+    </style>
 </head>
 <body>
-  <div class="container">
+
     <header>
-      <div class="brand">
-        <span class="brand-dot"></span>
-        <span>نمای نمونه</span>
-      </div>
-      <nav>
-        <a href="#features" class="active">امکانات</a>
-        <a href="#tool">ابزار سریع</a>
-      </nav>
+        <div class="container nav">
+            <a class="brand" href="https://mydot.one/" target="_blank" rel="noopener noreferrer">
+                <img src="https://mydot.one/logo/doto.png" alt="لوگوی MyDot" onerror="this.style.display='none'">
+                <span>MyDot | مای دات</span>
+            </a>
+            <a class="nav-btn" href="https://mydot.one/" target="_blank" rel="noopener noreferrer">ورود به MyDot</a>
+        </div>
     </header>
 
-    <section class="hero">
-      <span class="badge">نسخه آزمایشی تک‌صفحه‌ای</span>
-      <h1>طراحی سریع، سبک و آماده انتشار</h1>
-      <p>
-        این یک صفحه نمونه کامل با HTML، CSS و JavaScript خالص است که مستقیم روی GitHub Pages
-        یا هاست اجرا می‌شود و قابلیت توسعه به هر شکل دلخواه را دارد.
-      </p>
-      <div class="actions">
-        <button class="btn-primary" onclick="document.getElementById('tool').scrollIntoView({behavior:'smooth'})">
-          تست ابزار آنلاین
-        </button>
-        <button class="btn-ghost" onclick="toggleTheme()">تغییر تم روشن / تیره</button>
-      </div>
-    </section>
+    <main class="container">
+        <section class="hero">
+            <div class="badge">شبکه اجتماعی دات‌وان (DotOne)</div>
+            <h1>MyDot | شبکه اجتماعی مای دات</h1>
+            <p>
+                به MyDot بپیوندید؛ شبکه اجتماعی دات‌وان برای ارتباط با دیگران، اشتراک‌گذاری مطالب، دنبال کردن کاربران و ساختن جامعه‌ای پویا.
+            </p>
+            <div class="hero-actions">
+                <a class="btn-primary" href="https://mydot.one/" target="_blank" rel="noopener noreferrer">مشاهده سایت اصلی MyDot</a>
+                <a class="btn-secondary" href="#profiles">پیج‌های پربازدید</a>
+            </div>
+        </section>
 
-    <div class="section-head" id="features">
-      <h2>بخش‌های نمونه</h2>
-      <div class="filters">
-        <button class="filter-btn active" data-filter="all">همه</button>
-        <button class="filter-btn" data-filter="seo">سئو</button>
-        <button class="filter-btn" data-filter="auto">اتوماسیون</button>
-      </div>
-    </div>
+        <section id="profiles">
+            <h2 class="section-title"><span></span> پیج‌های پربازدید مای دات</h2>
+            <div class="grid">
+                <a class="card" href="https://mydot.one/profile/aroos" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top">
+                        <div class="avatar">A</div>
+                        <span class="tag">پربازدید</span>
+                    </div>
+                    <h3>پیج Aroos</h3>
+                    <p>مشاهده پروفایل و جدیدترین مطالب منتشرشده در صفحه Aroos در شبکه اجتماعی MyDot.</p>
+                    <div class="card-link">mydot.one/profile/aroos ↗</div>
+                </a>
 
-    <div class="grid" id="cardsGrid">
-      <article class="card" data-cat="seo">
-        <div>
-          <div class="card-tag">سئو</div>
-          <h3>ارسال خودکار نقشه سایت</h3>
-          <p>بررسی لینک‌های تازه و ارسال سریع به سرویس‌های ایندکس‌گذاری بدون نیاز به ورود دستی.</p>
-        </div>
-        <button class="btn-ghost" onclick="notify('ماژول سئو انتخاب شد.')">مشاهده جزئیات</button>
-      </article>
+                <a class="card" href="https://mydot.one/profile/comedy" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top">
+                        <div class="avatar">C</div>
+                        <span class="tag">پربازدید</span>
+                    </div>
+                    <h3>پیج Comedy</h3>
+                    <p>مشاهده پروفایل، ویدیوها و مطالب طنز و سرگرمی در صفحه Comedy در شبکه اجتماعی مای دات.</p>
+                    <div class="card-link">mydot.one/profile/comedy ↗</div>
+                </a>
 
-      <article class="card" data-cat="auto">
-        <div>
-          <div class="card-tag">اتوماسیون</div>
-          <h3>زمان‌بندی دوره‌ای</h3>
-          <p>اجرای منظم اسکریپت‌ها در بازه‌های مشخص با ثبت گزارش و جلوگیری از تکرار.</p>
-        </div>
-        <button class="btn-ghost" onclick="notify('ماژول اتوماسیون انتخاب شد.')">مشاهده جزئیات</button>
-      </article>
-
-      <article class="card" data-cat="auto">
-        <div>
-          <div class="card-tag">اتوماسیون</div>
-          <h3>مدیریت خطا و تلاش مجدد</h3>
-          <p>عبور خودکار از خطاهای موقت شبکه و ادامه مسیر بدون توقف کل فرآیند.</p>
-        </div>
-        <button class="btn-ghost" onclick="notify('ماژول مدیریت خطا انتخاب شد.')">مشاهده جزئیات</button>
-      </article>
-    </div>
-
-    <section class="mini-tool" id="tool">
-      <h2>شمارنده زنده متن و کاراکتر</h2>
-      <p>متنی وارد کنید تا تعداد کلمات، کاراکترها و خطوط به‌صورت لحظه‌ای محاسبه شود.</p>
-      <textarea id="sampleText" placeholder="اینجا بنویسید...">سلام! این یک متن نمونه برای بررسی شمارنده زنده است.</textarea>
-      <div class="stats">
-        <div>کلمات: <strong id="wordCount">0</strong></div>
-        <div>کاراکترها: <strong id="charCount">0</strong></div>
-        <div>خطوط: <strong id="lineCount">0</strong></div>
-      </div>
-    </section>
+                <a class="card" href="https://mydot.one/profile/babakzanjani" target="_blank" rel="noopener noreferrer">
+                    <div class="card-top">
+                        <div class="avatar">B</div>
+                        <span class="tag">پربازدید</span>
+                    </div>
+                    <h3>پیج Babak Zanjani</h3>
+                    <p>مشاهده پروفایل و مطالب صفحه Babak Zanjani در شبکه اجتماعی MyDot.</p>
+                    <div class="card-link">mydot.one/profile/babakzanjani ↗</div>
+                </a>
+            </div>
+        </section>
+    </main>
 
     <footer>
-      ساخته‌شده به‌عنوان پیش‌نمایش نمونه روی گیت‌هاب
+        <div class="container">
+            © MyDot (مای دات) — شبکه اجتماعی دات‌وان (DotOne)
+        </div>
     </footer>
-  </div>
 
-  <script>
-    const filterBtns = document.querySelectorAll(".filter-btn");
-    const cards = document.querySelectorAll(".card");
-
-    filterBtns.forEach((btn) => {
-      btn.addEventListener("click", () => {
-        filterBtns.forEach((b) => b.classList.remove("active"));
-        btn.classList.add("active");
-        const f = btn.dataset.filter;
-        cards.forEach((c) => {
-          c.style.display = f === "all" || c.dataset.cat === f ? "flex" : "none";
-        });
-      });
-    });
-
-    const textarea = document.getElementById("sampleText");
-    const wordEl = document.getElementById("wordCount");
-    const charEl = document.getElementById("charCount");
-    const lineEl = document.getElementById("lineCount");
-
-    function updateStats() {
-      const val = textarea.value;
-      const trimmed = val.trim();
-      wordEl.textContent = trimmed ? trimmed.split(/\s+/).length : 0;
-      charEl.textContent = val.length;
-      lineEl.textContent = val.length ? val.split(/\r\n|\r|\n/).length : 0;
-    }
-
-    textarea.addEventListener("input", updateStats);
-    updateStats();
-
-    let lightMode = false;
-    function toggleTheme() {
-      lightMode = !lightMode;
-      const root = document.documentElement;
-      if (lightMode) {
-        root.style.setProperty("--bg", "#f4f7fb");
-        root.style.setProperty("--surface", "#ffffff");
-        root.style.setProperty("--surface-2", "#eef2f8");
-        root.style.setProperty("--text", "#0f172a");
-        root.style.setProperty("--muted", "#475569");
-        root.style.setProperty("--border", "rgba(15, 23, 42, 0.12)");
-      } else {
-        root.style.setProperty("--bg", "#0b1020");
-        root.style.setProperty("--surface", "#121a30");
-        root.style.setProperty("--surface-2", "#18223f");
-        root.style.setProperty("--text", "#f3f6ff");
-        root.style.setProperty("--muted", "#9fb0d6");
-        root.style.setProperty("--border", "rgba(255, 255, 255, 0.09)");
-      }
-    }
-
-    function notify(msg) {
-      alert(msg);
-    }
-  </script>
 </body>
 </html>
